@@ -1,0 +1,845 @@
+.wellness {
+  --sand: #f5f0e8;
+  --stone: #e8e0d2;
+  --bark: #8c7b6b;
+  --moss: #5a6355;
+  --dusk: #3d3530;
+  --mist: #b8c4b8;
+  --warm-white: #faf7f2;
+  --accent: #c4a882;
+
+  font-family: 'Jost', 'Helvetica Neue', sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--dusk);
+  background: var(--warm-white);
+  overflow-x: hidden;
+}
+
+/* ── Hero ────────────────────────────────────────── */
+.wellness .hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  position: relative;
+  padding-top: 80px;
+}
+
+.wellness .hero-left {
+  background: var(--sand);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+.wellness .hero-left::before {
+  content: '';
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(196 168 130 / 15%), transparent 70%);
+  pointer-events: none;
+}
+
+.wellness .eyebrow {
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--bark);
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.wellness .eyebrow::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 1px;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.wellness .hero-headline {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(44px, 6vw, 84px);
+  font-weight: 300;
+  line-height: 1.05;
+  color: var(--dusk);
+  margin-bottom: 32px;
+}
+
+.wellness .hero-headline em {
+  font-style: italic;
+  color: var(--moss);
+}
+
+.wellness .hero-body {
+  font-size: 15px;
+  font-weight: 300;
+  color: var(--bark);
+  max-width: 410px;
+  line-height: 1.8;
+  margin-bottom: 36px;
+}
+
+.wellness .hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.wellness .hero-cta,
+.wellness .hero-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 16px 28px;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.wellness .hero-cta {
+  color: var(--dusk);
+  border: 1px solid var(--accent);
+}
+
+.wellness .hero-cta:hover {
+  background: var(--dusk);
+  color: var(--warm-white);
+}
+
+.wellness .hero-secondary {
+  color: var(--moss);
+  border: 1px solid rgb(140 123 107 / 22%);
+}
+
+.wellness .hero-secondary:hover {
+  border-color: var(--accent);
+  color: var(--dusk);
+}
+
+.wellness .hero-right {
+  position: relative;
+  background: var(--stone);
+  overflow: hidden;
+  min-height: 300px;
+}
+
+.wellness .hero-visual {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 60%, rgb(90 99 85 / 18%) 0%, transparent 60%),
+    radial-gradient(ellipse at 70% 30%, rgb(196 168 130 / 20%) 0%, transparent 55%),
+    linear-gradient(160deg, #e8e0d2 0%, #d4c9b8 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wellness .hero-ornament {
+  position: relative;
+  width: 260px;
+  height: 260px;
+}
+
+.wellness .hero-ornament svg {
+  width: 100%;
+  height: 100%;
+}
+
+.wellness .hero-tag {
+  position: absolute;
+  bottom: 48px;
+  right: 48px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 13px;
+  color: var(--bark);
+  letter-spacing: 0.05em;
+}
+
+/* ── Intro ───────────────────────────────────────── */
+.wellness .intro {
+  padding: 60px 28px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+
+.wellness .intro-rule {
+  display: block;
+  width: 1px;
+  height: 60px;
+  background: var(--accent);
+  margin: 0 auto 48px;
+}
+
+.wellness .intro-text {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(22px, 3vw, 34px);
+  font-weight: 300;
+  line-height: 1.55;
+  color: var(--dusk);
+}
+
+.wellness .intro-sub {
+  margin-top: 32px;
+  font-size: 14px;
+  color: var(--bark);
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.9;
+}
+
+/* ── Generic Panels ──────────────────────────────── */
+.wellness .panel {
+  padding: 60px 28px;
+}
+
+.wellness .panel.sand {
+  background: var(--sand);
+}
+
+.wellness .panel.dark {
+  background: var(--dusk);
+  color: var(--sand);
+}
+
+.wellness .panel-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.wellness .panel-label {
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--moss);
+  padding-top: 6px;
+  position: static;
+}
+
+.wellness .panel.dark .panel-label {
+  color: var(--mist);
+  opacity: 0.7;
+}
+
+.wellness .panel-label::after {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 1px;
+  background: var(--accent);
+  margin-top: 14px;
+}
+
+.wellness .panel-content h2,
+.wellness .panel-heading {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 300;
+  line-height: 1.15;
+  color: var(--dusk);
+  margin-bottom: 28px;
+}
+
+.wellness .panel.dark .panel-content h2,
+.wellness .panel.dark .panel-heading {
+  color: var(--sand);
+}
+
+.wellness .panel-content p,
+.wellness .panel-copy {
+  font-size: 15px;
+  color: var(--bark);
+  line-height: 1.85;
+  margin-bottom: 20px;
+  max-width: 620px;
+}
+
+.wellness .panel.dark .panel-content p,
+.wellness .panel.dark .panel-copy {
+  color: rgb(232 224 210 / 68%);
+}
+
+/* ── Programme Cards ─────────────────────────────── */
+.wellness .programme-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  margin-top: 38px;
+}
+
+.wellness .programme-card {
+  background: var(--warm-white);
+  border: 1px solid rgb(140 123 107 / 18%);
+  padding: 28px 22px;
+  min-height: 154px;
+}
+
+.wellness .programme-card span {
+  font-size: 10px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 400;
+}
+
+.wellness .programme-card h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--dusk);
+  line-height: 1.1;
+  margin: 16px 0 10px;
+}
+
+.wellness .programme-card p {
+  font-size: 12px;
+  color: var(--bark);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ── Principles ──────────────────────────────────── */
+.wellness .principles {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 18px;
+}
+
+.wellness .principle {
+  border-top: 1px solid var(--accent);
+  padding-top: 22px;
+}
+
+.wellness .principle h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--dusk);
+  margin-bottom: 8px;
+}
+
+.wellness .principle p {
+  font-size: 14px;
+  color: var(--bark);
+  line-height: 1.8;
+}
+
+/* ── Ritual Library ──────────────────────────────── */
+.wellness .ritual-header {
+  max-width: 1100px;
+  margin: 0 auto 64px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: end;
+}
+
+.wellness .ritual-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+}
+
+.wellness .ritual-card {
+  appearance: none;
+  font-family: inherit;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+  background: rgb(255 255 255 / 4%);
+  border: 1px solid rgb(255 255 255 / 8%);
+  padding: 36px 28px;
+  transition: background 0.3s, border-color 0.3s, transform 0.3s;
+  position: relative;
+  overflow: hidden;
+  min-height: 330px;
+}
+
+.wellness .ritual-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.wellness .ritual-card:hover,
+.wellness .ritual-card.active {
+  background: rgb(255 255 255 / 7%);
+  border-color: rgb(196 168 130 / 42%);
+  transform: translateY(-2px);
+}
+
+.wellness .ritual-card:hover::before,
+.wellness .ritual-card.active::before {
+  transform: scaleX(1);
+}
+
+.wellness .ritual-number {
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  color: var(--accent);
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.wellness .ritual-name {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--sand);
+  margin-bottom: 8px;
+  line-height: 1.05;
+}
+
+.wellness .ritual-subtitle {
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--mist);
+  opacity: 0.7;
+  margin-bottom: 18px;
+}
+
+.wellness .ritual-purpose {
+  font-size: 12px;
+  color: rgb(232 224 210 / 62%);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.wellness .ritual-meta {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--mist);
+  opacity: 0.58;
+}
+
+.wellness .ritual-meta span {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.wellness .begin-link {
+  position: absolute;
+  left: 28px;
+  bottom: 28px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* ── Ritual Detail ───────────────────────────────── */
+.wellness .ritual-detail-panel {
+  background: var(--sand);
+}
+
+.wellness .ritual-detail-card {
+  background: var(--warm-white);
+  border: 1px solid rgb(140 123 107 / 20%);
+  padding: clamp(34px, 5vw, 60px);
+  position: relative;
+  overflow: hidden;
+}
+
+.wellness .ritual-detail-card::after {
+  content: '';
+  position: absolute;
+  top: -180px;
+  right: -180px;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(196 168 130 / 12%), transparent 68%);
+  pointer-events: none;
+}
+
+.wellness .detail-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--moss);
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.wellness .detail-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(36px, 5vw, 60px);
+  font-weight: 300;
+  line-height: 1.05;
+  color: var(--dusk);
+  margin-bottom: 14px;
+  position: relative;
+  z-index: 1;
+}
+
+.wellness .detail-intro {
+  font-size: 15px;
+  color: var(--bark);
+  max-width: 620px;
+  line-height: 1.85;
+  margin-bottom: 34px;
+  position: relative;
+  z-index: 1;
+}
+
+.wellness .detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 38px;
+  position: relative;
+  z-index: 1;
+}
+
+.wellness .detail-meta span {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  border: 1px solid rgb(140 123 107 / 22%);
+  background: var(--sand);
+  padding: 9px 14px;
+}
+
+.wellness .ritual-steps {
+  display: grid;
+  gap: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.wellness .ritual-step {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 22px;
+  padding: 22px 0;
+  border-top: 1px solid rgb(140 123 107 / 16%);
+}
+
+.wellness .ritual-step-number {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 28px;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.wellness .ritual-step h4 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--dusk);
+  margin-bottom: 6px;
+}
+
+.wellness .ritual-step p {
+  font-size: 14px;
+  color: var(--bark);
+  line-height: 1.8;
+  max-width: 620px;
+  margin: 0;
+}
+
+.wellness .closing-line {
+  margin-top: 34px;
+  padding-top: 28px;
+  border-top: 1px solid rgb(140 123 107 / 20%);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  color: var(--moss);
+  line-height: 1.55;
+  position: relative;
+  z-index: 1;
+}
+
+/* ── Amenity Cards ───────────────────────────────── */
+.wellness .amenity-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-top: 34px;
+}
+
+.wellness .amenity-card {
+  border: 1px solid rgb(140 123 107 / 20%);
+  padding: 36px 32px;
+  background: var(--warm-white);
+}
+
+.wellness .amenity-card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--stone);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.wellness .amenity-card h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--dusk);
+  margin-bottom: 10px;
+}
+
+.wellness .amenity-card p {
+  font-size: 13px;
+  color: var(--bark);
+  line-height: 1.8;
+}
+
+.wellness .amenity-note {
+  margin-top: 28px;
+  font-size: 12px;
+  font-style: italic;
+  color: var(--bark);
+  opacity: 0.72;
+  padding-top: 16px;
+  border-top: 1px solid rgb(140 123 107 / 15%);
+}
+
+/* ── Property Grid ───────────────────────────────── */
+.wellness .property-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  margin-top: 36px;
+}
+
+.wellness .property-card {
+  background: var(--sand);
+  border: 1px solid rgb(140 123 107 / 18%);
+  padding: 28px 22px;
+  min-height: 150px;
+}
+
+.wellness .property-card h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--dusk);
+  margin-bottom: 10px;
+}
+
+.wellness .property-card p {
+  font-size: 12px;
+  color: var(--bark);
+  line-height: 1.7;
+}
+
+/* ── Footer CTA ──────────────────────────────────── */
+.wellness .footer-cta {
+  background: var(--dusk);
+  padding: 60px 28px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.wellness .footer-cta::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(196 168 130 / 8%), transparent 70%);
+}
+
+.wellness .footer-cta > * {
+  position: relative;
+}
+
+.wellness .footer-cta-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 28px;
+  font-weight: 400;
+}
+
+.wellness .footer-cta h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 300;
+  color: var(--sand);
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.wellness .footer-cta p {
+  font-size: 14px;
+  color: rgb(232 224 210 / 60%);
+  max-width: 540px;
+  margin: 0 auto 48px;
+  line-height: 1.9;
+}
+
+.wellness .footer-btn {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--dusk);
+  background: var(--accent);
+  padding: 18px 40px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.wellness .footer-btn:hover {
+  background: var(--sand);
+}
+
+/* ── Fade-In Animation ───────────────────────────── */
+.wellness .fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.wellness .fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Tablet (600px+) ─────────────────────────────── */
+@media (width >= 600px) {
+  .wellness .hero-actions {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .wellness .programme-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wellness .principles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wellness .ritual-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wellness .amenity-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wellness .property-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ── Desktop (900px+) ────────────────────────────── */
+@media (width >= 900px) {
+  .wellness .hero {
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+  }
+
+  .wellness .hero-left {
+    padding: 80px 60px;
+  }
+
+  .wellness .hero-right {
+    min-height: unset;
+  }
+
+  .wellness .intro {
+    padding: 120px 60px;
+  }
+
+  .wellness .panel {
+    padding: 100px 60px;
+  }
+
+  .wellness .panel-grid {
+    grid-template-columns: 280px 1fr;
+    gap: 80px;
+  }
+
+  .wellness .panel-label {
+    position: sticky;
+    top: 120px;
+  }
+
+  .wellness .ritual-header {
+    grid-template-columns: 280px 1fr;
+    gap: 80px;
+  }
+
+  .wellness .principles {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .wellness .amenity-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .wellness .footer-cta {
+    padding: 100px 60px;
+  }
+}
+
+/* ── Large Desktop (1200px+) ─────────────────────── */
+@media (width >= 1200px) {
+  .wellness .programme-cards {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .wellness .ritual-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .wellness .property-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
